@@ -1,6 +1,7 @@
 {
   "$schema": "https://jamdesk.com/docs.json",
-  "name": "Documentation",
+  "name": "TBPHP OEM Hardware Lab",
+  "projectId": "o3xynReVBaVQSyvPsmp8",
   "theme": "jam",
   "colors": {
     "primary": "#635BFF",
